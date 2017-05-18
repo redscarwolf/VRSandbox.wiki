@@ -8,6 +8,7 @@
    + Tracking in general Tutorial https://www.youtube.com/watch?v=bSeFrPrqZ2A
    + openCV(c++) und unity tutorial https://thomasmountainborn.com/category/unity-tutorials/
         + Forum https://forum.unity3d.com/threads/tutorial-using-c-opencv-within-unity.459434/
+   + unity-plugins selbst machen um c lib(dll) einzubinden https://docs.unity3d.com/Manual/NativePlugins.html
 
 ## QrCode
    + https://github.com/zxing/zxing
