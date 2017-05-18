@@ -5,6 +5,7 @@
    +  [Watson-test](https://drive.google.com/drive/folders/0B2Q6D41eG_Mcbzh1Sk5jd21uYnc?usp=sharing)
 + OpenCV
    + QrCode tracken https://www.youtube.com/watch?v=NxHdIdNXIO4
+   + Tracking in general Tutorial https://www.youtube.com/watch?v=bSeFrPrqZ2A
 
 ## QrCode
    + https://github.com/zxing/zxing
