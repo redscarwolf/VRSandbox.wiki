@@ -6,6 +6,7 @@
 + OpenCV
    + QrCode tracken https://www.youtube.com/watch?v=NxHdIdNXIO4
    + Tracking in general Tutorial https://www.youtube.com/watch?v=bSeFrPrqZ2A
+   + openCV(c++) und unity tutorial https://thomasmountainborn.com/category/unity-tutorials/
 
 ## QrCode
    + https://github.com/zxing/zxing
