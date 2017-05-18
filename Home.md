@@ -8,6 +8,9 @@
 
 ## QrCode
    + https://github.com/zxing/zxing
+   + Google Vision Barcode
+      + https://android-developers.googleblog.com/2015/08/barcode-detection-in-google-play.html
+      + https://github.com/googlesamples/android-vision
 ## details
 + [How to create Spline-based Mashes in Unity](https://www.youtube.com/watch?v=o9RK6O2kOKo)
     + Grundlagenverständnis von Mashes,Vertices,UVs,Triangles
