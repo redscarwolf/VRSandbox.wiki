@@ -7,3 +7,4 @@
 ## details
 + [How to create Spline-based Mashes in Unity](https://www.youtube.com/watch?v=o9RK6O2kOKo)
     + Grundlagenverständnis von Mashes,Vertices,UVs,Triangles
++ tensor Flow - maschineLearning open-source api von Google
