@@ -11,6 +11,7 @@
    + C++ und Unity
         + unity-plugins selbst machen um c lib(dll) einzubinden https://docs.unity3d.com/Manual/NativePlugins.html
         + video um c++ mit unity zu verbinden https://www.youtube.com/watch?v=w3jGgTHJoCY
+   + 70$ openCVUnity Plugin https://enoxsoftware.com/opencvforunity/documentation/about-opencv-for-unity/
 
 ## QrCode
    + https://github.com/zxing/zxing
