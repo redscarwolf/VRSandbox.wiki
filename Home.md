@@ -8,7 +8,8 @@
    + Tracking in general Tutorial https://www.youtube.com/watch?v=bSeFrPrqZ2A
    + openCV(c++) und unity tutorial https://thomasmountainborn.com/category/unity-tutorials/
         + Forum https://forum.unity3d.com/threads/tutorial-using-c-opencv-within-unity.459434/
-        + Hinweis: Um **DllImport** zu erkennen muss **using System.Runtime.InteropServices;** includoiert werden in Script
+        + Hinweis: Um **DllImport** zu erkennen muss **using System.Runtime.InteropServices;** includiert werden im Script
+   + tutorials official openCV http://docs.opencv.org/2.4/doc/tutorials/features2d/table_of_content_features2d/table_of_content_features2d.html#table-of-content-feature2d
    + C++ und Unity
         + unity-plugins selbst machen um c lib(dll) einzubinden https://docs.unity3d.com/Manual/NativePlugins.html
         + video um c++ mit unity zu verbinden https://www.youtube.com/watch?v=w3jGgTHJoCY
