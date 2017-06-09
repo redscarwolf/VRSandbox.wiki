@@ -6,6 +6,7 @@
 + OpenCV
    + QrCode tracken https://www.youtube.com/watch?v=NxHdIdNXIO4
    + Tracking in general Tutorial https://www.youtube.com/watch?v=bSeFrPrqZ2A
+        + [gitData](https://github.com/kylehounslow/opencv-tuts)
    + openCV(c++) und unity tutorial https://thomasmountainborn.com/category/unity-tutorials/
         + Forum https://forum.unity3d.com/threads/tutorial-using-c-opencv-within-unity.459434/
         + Hinweis: Um **DllImport** zu erkennen muss **using System.Runtime.InteropServices;** includiert werden im Script
