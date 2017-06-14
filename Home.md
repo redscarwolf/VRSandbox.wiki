@@ -4,6 +4,7 @@
 + [Watson Visual Recognition](https://www.ibm.com/watson/developercloud/visual-recognition.html)
    +  [Watson-test](https://drive.google.com/drive/folders/0B2Q6D41eG_Mcbzh1Sk5jd21uYnc?usp=sharing)
 + OpenCV
+   + [Aruco Marker](http://docs.opencv.org/3.1.0/d5/dae/tutorial_aruco_detection.html)
    + QrCode tracken https://www.youtube.com/watch?v=NxHdIdNXIO4
    + Tracking in general Tutorial https://www.youtube.com/watch?v=bSeFrPrqZ2A
         + [gitData](https://github.com/kylehounslow/opencv-tuts)
